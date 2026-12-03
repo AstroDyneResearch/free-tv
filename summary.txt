@@ -1,38 +1,38 @@
-Built 2026-12-02 06:53 UTC
-2710 channels, 1399 with a guide, 28479 guide entries
+Built 2026-12-03 11:33 UTC
+2705 channels, 1389 with a guide, 35706 guide entries
 
 By category:
   News: 79
   Local: 5
   Sports: 259
-  Movies: 218
-  Drama & Crime: 195
-  Reality: 139
-  Comedy: 77
+  Movies: 219
+  Drama & Crime: 194
+  Reality: 138
+  Comedy: 79
   Classic TV: 42
-  Game Shows: 63
+  Game Shows: 62
   Food & Home: 99
-  Travel & Nature: 119
-  Entertainment: 358
+  Travel & Nature: 118
+  Entertainment: 357
   Kids & Family: 126
-  Music: 136
+  Music: 137
   Español: 155
   International: 86
-  Other Cities: 554
+  Other Cities: 550
 
 By source (kept of offered; the rest were duplicates):
   Pluto: 449 of 457
-  Samsung: 444 of 594
-  Roku: 149 of 254
-  Tubi: 53 of 181
-  Plex: 304 of 702
-  Xumo: 110 of 389
-  Vizio: 125 of 482
+  Samsung: 443 of 593
+  Roku: 148 of 253
+  Tubi: 48 of 177
+  Plex: 301 of 695
+  Xumo: 111 of 389
+  Vizio: 126 of 482
   LG: 64 of 459
-  TCL: 105 of 494
+  TCL: 106 of 494
   Local Now: 367 of 542
-  Distro: 239 of 336
-  Whale: 61 of 196
+  Distro: 240 of 336
+  Whale: 62 of 196
   Fire TV: 42 of 122
   Tablo: 70 of 166
   Cineverse: 7 of 29
