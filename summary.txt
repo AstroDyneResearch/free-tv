@@ -1,10 +1,10 @@
-Built 2026-12-07 22:50 UTC
-2711 channels, 1398 with a guide, 35507 guide entries
+Built 2026-12-08 21:21 UTC
+2706 channels, 1392 with a guide, 35100 guide entries
 
 By category:
-  News: 79
+  News: 78
   Local: 5
-  Sports: 259
+  Sports: 260
   Movies: 219
   Drama & Crime: 194
   Reality: 138
@@ -18,15 +18,15 @@ By category:
   Music: 137
   Español: 155
   International: 86
-  Other Cities: 554
+  Other Cities: 549
 
 By source (kept of offered; the rest were duplicates):
   Pluto: 450 of 458
   Samsung: 443 of 593
   Roku: 147 of 253
-  Tubi: 54 of 182
-  Plex: 304 of 699
-  Xumo: 109 of 389
+  Tubi: 49 of 177
+  Plex: 303 of 699
+  Xumo: 110 of 389
   Vizio: 126 of 482
   LG: 64 of 459
   TCL: 106 of 494
