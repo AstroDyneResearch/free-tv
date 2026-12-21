@@ -1,8 +1,8 @@
-Built 2026-12-20 15:14 UTC
-2718 channels, 1403 with a guide, 41531 guide entries
+Built 2026-12-21 18:55 UTC
+2718 channels, 1403 with a guide, 42462 guide entries
 
 By category:
-  News: 80
+  News: 79
   Local: 5
   Sports: 262
   Movies: 219
@@ -13,12 +13,12 @@ By category:
   Game Shows: 62
   Food & Home: 99
   Travel & Nature: 119
-  Entertainment: 363
+  Entertainment: 362
   Kids & Family: 126
   Music: 138
   Español: 157
   International: 86
-  Other Cities: 545
+  Other Cities: 547
 
 By source (kept of offered; the rest were duplicates):
   Pluto: 458 of 466
